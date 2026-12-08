@@ -1,0 +1,40 @@
+/*
+ * GoSmooth for WooCommerce: the settings page.
+ * The page uses WordPress admin markup; this only spaces the status card.
+ */
+
+.gosmooth-admin .gosmooth-card {
+	margin-block-end: 24px;
+}
+
+.gosmooth-status {
+	margin-block: 8px 12px;
+	border-collapse: collapse;
+}
+
+.gosmooth-status th,
+.gosmooth-status td {
+	padding-block: 4px;
+	padding-inline: 0 16px;
+	text-align: start;
+	vertical-align: top;
+}
+
+.gosmooth-status th {
+	font-weight: 400;
+	color: #50575e;
+}
+
+.gosmooth-disconnect {
+	margin-block-start: 16px;
+}
+
+.gosmooth-disconnect summary {
+	inline-size: fit-content;
+	color: #b32d2e;
+	cursor: pointer;
+}
+
+.gosmooth-disconnect[open] summary {
+	margin-block-end: 8px;
+}

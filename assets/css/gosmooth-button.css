@@ -1,0 +1,57 @@
+/*
+ * GoSmooth for WooCommerce: the "Order on WhatsApp" button.
+ * Logical properties only, so it reads the same in right-to-left themes.
+ */
+
+.gosmooth-whatsapp {
+	display: block;
+	clear: both;
+	box-sizing: border-box;
+	max-inline-size: 100%;
+	margin-block: 12px;
+	margin-inline: 0;
+}
+
+.gosmooth-whatsapp a.gosmooth-whatsapp-button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	box-sizing: border-box;
+	inline-size: 100%;
+	min-block-size: 44px;
+	padding-block: 10px;
+	padding-inline: 16px;
+	border: 0;
+	border-radius: 4px;
+	background-color: #25d366;
+	color: #0b1f14;
+	font-weight: 600;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+	box-shadow: none;
+}
+
+.gosmooth-whatsapp a.gosmooth-whatsapp-button:hover,
+.gosmooth-whatsapp a.gosmooth-whatsapp-button:focus {
+	background-color: #1fc15c;
+	color: #0b1f14;
+	text-decoration: none;
+}
+
+.gosmooth-whatsapp a.gosmooth-whatsapp-button:focus-visible {
+	outline: 2px solid #0b1f14;
+	outline-offset: 2px;
+}
+
+.gosmooth-whatsapp-button__icon {
+	flex: 0 0 auto;
+	inline-size: 20px;
+	block-size: 20px;
+	fill: currentColor;
+}
+
+.gosmooth-whatsapp-button__label {
+	overflow-wrap: anywhere;
+}

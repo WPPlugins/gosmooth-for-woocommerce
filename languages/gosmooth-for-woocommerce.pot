@@ -1,0 +1,248 @@
+# Copyright (C) 2026 GoSmooth
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: GoSmooth for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gosmooth-for-woocommerce\n"
+"POT-Creation-Date: 2026-11-29T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gosmooth-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: gosmooth-for-woocommerce.php
+#: includes/class-gosmooth-admin.php:81
+#: includes/class-gosmooth-admin.php:479
+msgid "GoSmooth for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: gosmooth-for-woocommerce.php
+msgid "Connect your WooCommerce store to GoSmooth and add an Order on WhatsApp button to your product pages."
+msgstr ""
+
+#. Author of the plugin
+#: gosmooth-for-woocommerce.php
+#: includes/class-gosmooth-admin.php:82
+msgid "GoSmooth"
+msgstr ""
+
+#. Author URI of the plugin
+#: gosmooth-for-woocommerce.php
+msgid "https://gosmooth.ai"
+msgstr ""
+
+#: gosmooth-for-woocommerce.php:98
+msgid "GoSmooth for WooCommerce needs WooCommerce. Install and activate WooCommerce to use it."
+msgstr ""
+
+#: includes/class-gosmooth-settings.php:195
+#: includes/class-gosmooth-admin.php:647
+msgid "Order on WhatsApp"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:118
+msgid "Settings"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:146
+msgid "GoSmooth for WooCommerce is active. Add your WhatsApp button or connect your store to GoSmooth."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:147
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:209
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:421
+msgid "Your store is connected to GoSmooth."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:422
+msgid "The connection was cancelled. Nothing was changed."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:423
+msgid "GoSmooth could not connect your store. Please try again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:424
+msgid "This connection attempt expired or was already used. Press Connect to start again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:425
+msgid "Too many tries. Wait a few minutes, then press Connect again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:426
+msgid "This return from GoSmooth could not be matched to your Connect request. Press Connect to start again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:427
+msgid "GoSmooth can only connect to a store that uses HTTPS."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:428
+msgid "Your store is disconnected from GoSmooth."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:429
+msgid "The connection was removed from this site, but GoSmooth did not confirm it. Check in GoSmooth that the store is disconnected."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:430
+msgid "GoSmooth could not be reached, so your store is still connected. Please try again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:431
+msgid "This store was disconnected in GoSmooth. Press Connect to link it again."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:432
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:433
+msgid "Settings saved. The WhatsApp number needs 8 to 15 digits, with the country code. The button stays hidden until it does."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:503
+#: includes/class-gosmooth-admin.php:511
+msgid "Connect to GoSmooth"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:504
+msgid "GoSmooth answers your buyers on WhatsApp, Instagram and Facebook Messenger and takes their orders. It reads your products from this store so its answers match your catalog."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:514
+msgid "You will sign in or create a GoSmooth account, then come back here."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:516
+msgid "GoSmooth can only connect to a store that uses HTTPS. This site is not on HTTPS yet. The WhatsApp button below works without a connection."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:533
+msgid "Connected to GoSmooth"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:537
+msgid "Workspace"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:541
+msgid "Store"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:545
+#: includes/class-gosmooth-admin.php:638
+msgid "WhatsApp number"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:550
+msgid "No WhatsApp number connected in GoSmooth yet"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:557
+msgid "GoSmooth could not be reached just now. This is the last status it gave."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:561
+msgid "Open GoSmooth"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:565
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:566
+msgid "This also removes the products GoSmooth imported from this store. Your WooCommerce store is not changed."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:570
+msgid "Disconnect this store"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:587
+msgid "WhatsApp button"
+msgstr ""
+
+#. translators: %s: a phone number with its country code, for example +212600000000
+#: includes/class-gosmooth-admin.php:593
+#, php-format
+msgid "Buyers who tap the button open a WhatsApp chat with %s."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:597
+msgid "The button is hidden until there is a WhatsApp number to open."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:608
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:612
+msgid "Show the button on product pages"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:617
+msgid "Cart page"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:621
+msgid "Show the button on the cart page"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:627
+msgid "GoSmooth number"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:631
+msgid "Use my GoSmooth number"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:633
+msgid "The button opens the WhatsApp number connected in GoSmooth. If there is none, it uses the number below."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:641
+msgid "Digits only, starting with the country code. No plus sign, spaces or leading zero."
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:645
+msgid "Button label"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:651
+msgid "Position"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:654
+msgid "After the add to cart button"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:655
+msgid "Before the add to cart button"
+msgstr ""
+
+#: includes/class-gosmooth-admin.php:661
+msgid "Save changes"
+msgstr ""
+
+#. translators: 1: product name, 2: quantity in the cart
+#: includes/class-gosmooth-button.php:113
+#, php-format
+msgid "%1$s x %2$s"
+msgstr ""
+
+#: includes/class-gosmooth-button.php
+msgid "Hello, I would like to order:"
+msgstr ""
